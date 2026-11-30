@@ -1,0 +1,4 @@
+# Private history deployment
+Disabled by default. Obtain ethics approval and define retention and privacy notices before enabling real participant storage.
+Configure Streamlit OIDC authentication with a trusted provider, exact redirect URI, strong cookie secret and verified issuer/subject claims. Configure DATABASE_URL using a least-privilege PostgreSQL role and TLS certificate verification. Apply db/001_assessments.sql as a migration administrator. Set ENABLE_PRIVATE_HISTORY=true only after staging checks.
+Do not commit credentials. Verify cross-account isolation, consent, logout, deletion, backup retention and database failures with a real staging database. Current tests use mocks and do not establish production security. Deletion removes active database records; backup retention must be separately documented.
