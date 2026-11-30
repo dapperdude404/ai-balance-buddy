@@ -1,5 +1,28 @@
 <div align="center">
 
+# AI Balance Buddy 3.0
+### Advanced Intelligence Edition · Development Preview
+
+![Python](https://img.shields.io/badge/Python-3.11-blue) ![Streamlit](https://img.shields.io/badge/Streamlit-Dashboard-red) ![Research](https://img.shields.io/badge/Data-Synthetic-orange)
+
+[Live v2 demo](https://ai-balance-buddy-efjzcwv3ohhckmzbuaapcp.streamlit.app/) · [CI results](https://github.com/dapperdude404/ai-balance-buddy/actions) · [V3 roadmap](docs/v3-roadmap.md)
+
+</div>
+
+## Development status
+
+| Module | Status |
+|---|---|
+| What-if simulation and focus coach | Phase 1 CI passed |
+| LightGBM, CatBoost, Optuna | Implemented; verification pending |
+| Bounded counterfactual search | Implemented; verification pending |
+| Multilingual UI, PDF and exports | Planned |
+| Accounts, consent and PostgreSQL | Planned |
+
+Production remains on main. This branch is not a production release.
+
+<div align="center">
+
 # AI BALANCE BUDDY
 ### Version 2.0 — Research & Development Edition
 
