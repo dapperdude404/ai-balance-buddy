@@ -205,3 +205,7 @@ ai-balance-buddy/
 ## Private history
 
 See [secure deployment guide](docs/private-history.md). OIDC and PostgreSQL configuration required; no real participant collection enabled.
+
+## Release engineering
+
+Phase 4 automated checks passed. Phase 5 adds dependency auditing, potential-secret detection and PostgreSQL integration testing. New checks and staging remain pending. See [release gates](docs/v3-release-checklist.md).
