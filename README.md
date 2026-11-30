@@ -14,9 +14,9 @@
 | Module | Status |
 |---|---|
 | What-if simulation and focus coach | Phase 1 CI passed |
-| LightGBM, CatBoost, Optuna | Implemented; verification pending |
-| Bounded counterfactual search | Implemented; verification pending |
-| Multilingual UI, PDF and exports | Planned |
+| LightGBM, CatBoost, Optuna | Automated checks passed |
+| Bounded counterfactual search | Automated checks passed |
+| Multilingual assessment labels, PDF and synthetic CSV | Implemented; verification pending |
 | Accounts, consent and PostgreSQL | Planned |
 
 Production remains on main. This branch is not a production release.
