@@ -12,8 +12,8 @@ st.markdown("<style>.block-container{max-width:1200px;padding-top:2rem}[data-tes
 @st.cache_resource(show_spinner="Preparing synthetic research model...")
 def model_and_report():
     return train(save=False)
-st.title("⚖️ AI Balance Buddy 2.0")
-st.caption("Sprint 1 research preview · schema "+SCHEMA_VERSION)
+st.title("⚖️ AI Balance Buddy 3.0")
+st.caption("Advanced Intelligence development preview · schema "+SCHEMA_VERSION)
 st.caption("Explainable machine learning for balanced Gen-AI use among university students")
 st.info("Research demonstration using 400 **synthetic** student profiles. Scores are illustrative and not validated diagnoses. Survey responses are not stored.")
 with st.sidebar:
@@ -40,6 +40,7 @@ with st.sidebar:
 record={'Age':age,'Academic_Level':level,'Discipline':discipline,'Weekly_GenAI_Hours':hours,'Task_Brainstorming':int(brainstorm),'Task_Drafting':int(drafting),'Task_Coding':int(coding),'Quota_Enforced':int(quota),'Cognitive_Isolation_Mode':int(isolation),'Prompt_Complexity':prompt,'Fact_Check_Freq':fact,'Content_Mod_Rate':mod,'Blank_Page_Paralysis':blank,'System_Outage_Anxiety':outage,'Skill_Atrophy_Sense':atrophy,'Late_Night_Dependency':night}
 try:
     X=encode_survey(record)
+    st.session_state['assessment_v3']=record
 except SurveyValidationError as exc:
     st.error("Survey validation error: "+str(exc))
     st.stop()
