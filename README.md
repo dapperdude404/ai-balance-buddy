@@ -16,8 +16,8 @@
 | What-if simulation and focus coach | Phase 1 CI passed |
 | LightGBM, CatBoost, Optuna | Automated checks passed |
 | Bounded counterfactual search | Automated checks passed |
-| Multilingual assessment labels, PDF and synthetic CSV | Implemented; verification pending |
-| Accounts, consent and PostgreSQL | Planned |
+| Multilingual assessment labels, PDF and synthetic CSV | Automated checks passed |
+| Accounts, consent and PostgreSQL | Prototype committed; disabled by default; staging pending |
 
 Production remains on main. This branch is not a production release.
 
@@ -201,3 +201,7 @@ ai-balance-buddy/
 *Academic research prototype · Development release 2.0*
 
 </div>
+
+## Private history
+
+See [secure deployment guide](docs/private-history.md). OIDC and PostgreSQL configuration required; no real participant collection enabled.
