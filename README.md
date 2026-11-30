@@ -1,5 +1,28 @@
 <div align="center">
 
+# AI Balance Buddy 3.0
+### Advanced Intelligence Edition · Development Preview
+
+![Python](https://img.shields.io/badge/Python-3.11-blue) ![Streamlit](https://img.shields.io/badge/Streamlit-Dashboard-red) ![Research](https://img.shields.io/badge/Data-Synthetic-orange)
+
+[Live v2 demo](https://ai-balance-buddy-efjzcwv3ohhckmzbuaapcp.streamlit.app/) · [CI results](https://github.com/dapperdude404/ai-balance-buddy/actions) · [V3 roadmap](docs/v3-roadmap.md)
+
+</div>
+
+## Development status
+
+| Module | Status |
+|---|---|
+| What-if simulation and focus coach | Phase 1 CI passed |
+| LightGBM, CatBoost, Optuna | Automated checks passed |
+| Bounded counterfactual search | Automated checks passed |
+| Multilingual assessment labels, PDF and synthetic CSV | Automated checks passed |
+| Accounts, consent and PostgreSQL | Prototype committed; disabled by default; staging pending |
+
+Production remains on main. This branch is not a production release.
+
+<div align="center">
+
 # AI BALANCE BUDDY
 ### Version 2.0 — Research & Development Edition
 
@@ -178,3 +201,11 @@ ai-balance-buddy/
 *Academic research prototype · Development release 2.0*
 
 </div>
+
+## Private history
+
+See [secure deployment guide](docs/private-history.md). OIDC and PostgreSQL configuration required; no real participant collection enabled.
+
+## Release engineering
+
+Phase 4 automated checks passed. Phase 5 adds dependency auditing, potential-secret detection and PostgreSQL integration testing. New checks and staging remain pending. See [release gates](docs/v3-release-checklist.md).
