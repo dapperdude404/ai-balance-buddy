@@ -16,3 +16,9 @@ editing=st.slider("Independent editing",1,5,int(baseline["Content_Mod_Rate"]))
 result=simulate(load_model(),baseline,{"Weekly_GenAI_Hours":hours,"Fact_Check_Freq":fact,"Content_Mod_Rate":editing})
 st.metric("Hypothetical score",result["after"],result["delta"])
 st.caption("Baseline: "+str(result["before"]))
+
+if st.button("Find hypothetical alternatives"):
+    from ml.counterfactual import search
+    rows=search(load_model(),baseline)
+    if rows: st.dataframe(rows)
+    else: st.info("No score-increasing alternative found in the bounded search.")
