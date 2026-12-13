@@ -209,3 +209,7 @@ See [secure deployment guide](docs/private-history.md). OIDC and PostgreSQL conf
 ## Release engineering
 
 Phase 4 automated checks passed. Phase 5 adds dependency auditing, potential-secret detection and PostgreSQL integration testing. New checks and staging remain pending. See [release gates](docs/v3-release-checklist.md).
+
+### Release candidate verification
+
+PostgreSQL 16 integration and account-scoped deletion tests passed. Dependency audit flagged runner setuptools 79.0.1; CI now requires >=84.1.0. Remediation and secret scan verification pending. Production remains unchanged.
