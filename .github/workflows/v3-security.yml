@@ -17,9 +17,11 @@ jobs:
       - uses: actions/setup-python@v6
         with:
           python-version: '3.11'
+      - run: python -m pip install --upgrade 'setuptools>=84.1.0'
       - run: python -m pip install -r requirements.txt pip-audit detect-secrets
       - run: pip-audit
-      - run: |
+      - if: always()
+        run: |
           detect-secrets scan --all-files > /tmp/secrets.json
           python -c 'import json; assert not json.load(open("/tmp/secrets.json"))["results"], "Potential secrets require review"'
   database:
