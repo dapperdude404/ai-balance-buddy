@@ -23,7 +23,15 @@ jobs:
       - if: always()
         run: |
           detect-secrets scan --all-files > /tmp/secrets.json
-          python -c 'import json; assert not json.load(open("/tmp/secrets.json"))["results"], "Potential secrets require review"'
+          python - <<'PY'
+          import json
+          results = json.load(open('/tmp/secrets.json'))['results']
+          for path, findings in results.items():
+              for finding in findings:
+                  print(f"Potential secret: {path}:{finding['line_number']} ({finding['type']})")
+          if results:
+              raise SystemExit('Potential secrets require review')
+          PY
   database:
     runs-on: ubuntu-24.04
     services:
