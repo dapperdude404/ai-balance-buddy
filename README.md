@@ -213,3 +213,7 @@ Phase 4 automated checks passed. Phase 5 adds dependency auditing, potential-sec
 ### Release candidate verification
 
 PostgreSQL 16 integration and account-scoped deletion tests passed. Dependency audit flagged runner setuptools 79.0.1; CI now requires >=84.1.0. Remediation and secret scan verification pending. Production remains unchanged.
+
+### Current release gate review
+
+Dependency audit and PostgreSQL integration passed at 0bca7f9. Secret detection remains blocking; CI now reports only finding locations and detector types for safe review. No findings have been waived. PR #3 remains unreleased.
